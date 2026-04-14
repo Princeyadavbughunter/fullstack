@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.App {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #d32f2f;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Admin Login Box */
+.admin-login-box {
+  max-width: 400px;
+  margin: 10px auto 0;
+  background: #ff6f00;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(255,111,0,0.3);
+  transition: background 0.2s;
+}
+
+.admin-login-box:hover {
+  background: #e65100;
+}
+
+.admin-login-box .arrow {
+  font-size: 12px;
+}
+
+.admin-panel {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff8e1;
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+  text-align: center;
+  border: 1px solid #ffe0b2;
+  border-top: none;
+}
+
+.admin-panel p {
+  margin-bottom: 12px;
+  color: #e65100;
+  font-size: 14px;
+}
+
+.admin-btn {
+  padding: 10px 30px;
+  background: #ff6f00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.admin-btn:hover {
+  background: #e65100;
+}
+
+/* Auth Pages */
+.auth-box {
+  max-width: 400px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-box input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-box button {
+  padding: 12px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #b71c1c;
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 15px;
+  color: #1976d2;
+  cursor: pointer;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+
+.msg {
+  text-align: center;
+  padding: 10px;
+  margin: 10px 0;
+  background: #e8f5e9;
+  border-radius: 6px;
+  color: #2e7d32;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.role-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.admin-badge {
+  background: #ff6f00;
+}
+
+.user-badge {
+  background: #1976d2;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background: #757575;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #616161;
+}
+
+/* Sections */
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pending-section {
+  border-left: 4px solid #ff6f00;
+}
+
+/* Booking Form */
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form input, .form select {
+  flex: 1;
+  min-width: 140px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form button {
+  padding: 10px 24px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.form button:hover {
+  background: #b71c1c;
+}
+
+/* Tables */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th, .table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.table th {
+  background: #d32f2f;
+  color: white;
+}
+
+.table tr:hover {
+  background: #fafafa;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+/* Status */
+.status-free {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-booked {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.status-pending {
+  background: #fff3e0;
+  color: #e65100;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.status-confirmed {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.status-rejected {
+  background: #ffebee;
+  color: #c62828;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* Buttons */
+.action-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.confirm-btn {
+  padding: 6px 14px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.confirm-btn:hover {
+  background: #1b5e20;
+}
+
+.reject-btn {
+  padding: 6px 14px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.reject-btn:hover {
+  background: #b71c1c;
+}
+
+.cancel-btn {
+  padding: 5px 14px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #c62828;
+}
